@@ -1,0 +1,52 @@
+{
+  "name": "dsh-wechat-deal-logger",
+  "version": "0.1.0",
+  "description": "粘贴微信聊天片段，自动整理成结构化交易备忘，存本地 SQLite，随时按关键词找回「当时到底怎么说的」。不读取微信数据库，不登录微信。 Paste WeChat chat excerpts into structured deal memos stored in local SQLite, searchable by keyword.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wechat",
+    "deal-logger",
+    "sqlite",
+    "微信",
+    "交易留痕",
+    "报价",
+    "聊天记录"
+  ],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuhange789/dsh-wechat-deal-logger.git"
+  },
+  "homepage": "https://github.com/liuhange789/dsh-wechat-deal-logger#readme",
+  "bugs": {
+    "url": "https://github.com/liuhange789/dsh-wechat-deal-logger/issues"
+  }
+}
