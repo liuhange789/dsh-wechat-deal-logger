@@ -1,6 +1,6 @@
 {
   "name": "dsh-wechat-deal-logger",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "粘贴微信聊天片段，自动整理成结构化交易备忘，存本地 SQLite，随时按关键词找回「当时到底怎么说的」。不读取微信数据库，不登录微信。 Paste WeChat chat excerpts into structured deal memos stored in local SQLite, searchable by keyword.",
   "keywords": [
     "dsh",
