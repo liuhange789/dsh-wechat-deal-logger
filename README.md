@@ -1,6 +1,12 @@
 # dsh-wechat-deal-logger
 
-**粘贴微信聊天片段，自动整理成结构化交易备忘，存本地 SQLite，随时按关键词找回「当时到底怎么说的」。**
+微信里谈好的价，过两周就找不到聊天记录了？
+
+粘贴聊天片段，自动整理出对方、事项、金额、约定时间，存本地随时搜。
+
+```bash
+dsh plugin --profile web add dsh-wechat-deal-logger
+```
 
 ## 它解决什么问题
 
@@ -126,7 +132,7 @@ dsh plugin --profile web add dsh-wechat-deal-logger
 
 **产品名**：dsh-wechat-deal-logger
 
-**中文一句话**：粘贴微信聊天片段，自动整理成结构化交易备忘并存本地 SQLite，随时按关键词找回当时的报价、金额和约定时间。
+**中文一句话**：粘贴微信聊天，自动提取对方、事项、金额和约定时间，存成本地可搜索的交易备忘。
 
 **English one-liner**: Paste a WeChat chat excerpt and turn it into a structured deal memo stored in local SQLite, so you can find the quoted price, amount and agreed date later.
 
